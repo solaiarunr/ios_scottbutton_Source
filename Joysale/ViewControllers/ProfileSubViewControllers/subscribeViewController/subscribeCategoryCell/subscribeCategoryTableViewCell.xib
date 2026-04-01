@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="subscribeCategoryTableViewCell" customModule="AppName" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1dV-dg-M9r">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Z4a-n7-YQZ">
+                                <rect key="frame" x="15" y="0.0" width="50" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="GrH-4p-DP2"/>
+                                    <constraint firstAttribute="width" constant="50" id="hrJ-dr-ZxK"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Electronic" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9ER-fk-hPG">
+                                <rect key="frame" x="75" y="15.333333333333334" width="72.333333333333314" height="19.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="UZq-uh-nMO">
+                                <rect key="frame" x="255" y="0.0" width="50" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="LvD-tN-iCt"/>
+                                    <constraint firstAttribute="width" constant="50" id="klI-yF-bJa"/>
+                                </constraints>
+                                <color key="tintColor" name="AppThemeColor"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="bell" catalog="system"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="UZq-uh-nMO" secondAttribute="bottom" id="3Jr-Q8-VDM"/>
+                            <constraint firstItem="Z4a-n7-YQZ" firstAttribute="leading" secondItem="1dV-dg-M9r" secondAttribute="leading" constant="15" id="4oL-wp-mqh"/>
+                            <constraint firstItem="Z4a-n7-YQZ" firstAttribute="centerY" secondItem="1dV-dg-M9r" secondAttribute="centerY" id="IR9-nk-nJM"/>
+                            <constraint firstAttribute="trailing" secondItem="UZq-uh-nMO" secondAttribute="trailing" constant="15" id="PuC-cs-GXc"/>
+                            <constraint firstItem="UZq-uh-nMO" firstAttribute="top" secondItem="1dV-dg-M9r" secondAttribute="top" id="TMn-Tw-iTW"/>
+                            <constraint firstItem="UZq-uh-nMO" firstAttribute="centerY" secondItem="1dV-dg-M9r" secondAttribute="centerY" id="Wa9-DB-oOT"/>
+                            <constraint firstItem="9ER-fk-hPG" firstAttribute="leading" secondItem="Z4a-n7-YQZ" secondAttribute="trailing" constant="10" id="py7-1h-YB4"/>
+                            <constraint firstItem="9ER-fk-hPG" firstAttribute="centerY" secondItem="1dV-dg-M9r" secondAttribute="centerY" id="wmO-qf-YQ8"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="1dV-dg-M9r" secondAttribute="trailing" id="JNc-tZ-Zyg"/>
+                    <constraint firstItem="1dV-dg-M9r" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="fVr-N9-nBM"/>
+                    <constraint firstItem="1dV-dg-M9r" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="sVj-yL-TeH"/>
+                    <constraint firstAttribute="bottom" secondItem="1dV-dg-M9r" secondAttribute="bottom" id="vV9-Jh-LFt"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="categoryImg" destination="Z4a-n7-YQZ" id="BTn-Tf-Ga6"/>
+                <outlet property="titleLbl" destination="9ER-fk-hPG" id="tGJ-7t-Yma"/>
+                <outlet property="unSubscribeBtn" destination="UZq-uh-nMO" id="xmh-xi-Vex"/>
+            </connections>
+            <point key="canvasLocation" x="119" y="20"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="bell" catalog="system" width="125" height="128"/>
+        <namedColor name="AppThemeColor">
+            <color red="0.54500001668930054" green="0.77300000190734863" blue="0.24699999392032623" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

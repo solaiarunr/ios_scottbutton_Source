@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="advertiseWithusViewController" customModule="Scott_Button" customModuleProvider="target">
+            <connections>
+                <outlet property="descLbl" destination="FXy-a7-Lbh" id="EHi-Qr-n35"/>
+                <outlet property="documentPreView" destination="I8g-lY-WGp" id="vxA-My-Lfq"/>
+                <outlet property="downloadBtn" destination="F5g-2t-0fj" id="cwX-zP-2hs"/>
+                <outlet property="loader" destination="xew-V2-E3s" id="Xw0-aO-kMo"/>
+                <outlet property="titleLbl" destination="J7e-fS-Gl4" id="Ne2-GW-Uu5"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XnR-JP-P2y">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Price details are given in the document, kindly check the document for price details" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J7e-fS-Gl4">
+                            <rect key="frame" x="10" y="10" width="355" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="oVY-JM-NKA"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="attachment_image" translatesAutoresizingMaskIntoConstraints="NO" id="I8g-lY-WGp">
+                            <rect key="frame" x="0.0" y="80" width="375" height="250"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="250" id="KAR-bF-E3e"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Contact Number: 0452 - 222222; Email : scottbutton@mailinator.com." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FXy-a7-Lbh">
+                            <rect key="frame" x="10" y="335" width="355" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="cDZ-Jm-F9P"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="F5g-2t-0fj">
+                            <rect key="frame" x="145" y="405" width="85" height="35"/>
+                            <color key="backgroundColor" name="AppThemeColor"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="85" id="UbQ-vV-ojk"/>
+                                <constraint firstAttribute="height" constant="35" id="ebi-mw-AxO"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Download">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="downloadBtn_Act:" destination="-1" eventType="touchUpInside" id="38d-lK-7Hx"/>
+                            </connections>
+                        </button>
+                        <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="xew-V2-E3s">
+                            <rect key="frame" x="177.5" y="412" width="20" height="20"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="20" id="3P0-IE-oW1"/>
+                                <constraint firstAttribute="width" constant="20" id="afC-oF-kl6"/>
+                            </constraints>
+                        </activityIndicatorView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="J7e-fS-Gl4" firstAttribute="top" secondItem="XnR-JP-P2y" secondAttribute="top" constant="10" id="11H-Jh-UV0"/>
+                        <constraint firstItem="xew-V2-E3s" firstAttribute="top" secondItem="FXy-a7-Lbh" secondAttribute="bottom" constant="27" id="3nE-4Z-dlq"/>
+                        <constraint firstItem="xew-V2-E3s" firstAttribute="centerX" secondItem="XnR-JP-P2y" secondAttribute="centerX" id="Hiy-Rv-pTn"/>
+                        <constraint firstItem="FXy-a7-Lbh" firstAttribute="top" secondItem="I8g-lY-WGp" secondAttribute="bottom" constant="5" id="MPr-jF-laK"/>
+                        <constraint firstAttribute="trailing" secondItem="J7e-fS-Gl4" secondAttribute="trailing" constant="10" id="Ti9-5z-lpk"/>
+                        <constraint firstItem="FXy-a7-Lbh" firstAttribute="leading" secondItem="XnR-JP-P2y" secondAttribute="leading" constant="10" id="XvV-6w-x8P"/>
+                        <constraint firstItem="F5g-2t-0fj" firstAttribute="top" secondItem="FXy-a7-Lbh" secondAttribute="bottom" constant="20" id="eMt-nB-B4J"/>
+                        <constraint firstItem="I8g-lY-WGp" firstAttribute="leading" secondItem="XnR-JP-P2y" secondAttribute="leading" id="jTC-7h-mxY"/>
+                        <constraint firstItem="I8g-lY-WGp" firstAttribute="top" secondItem="J7e-fS-Gl4" secondAttribute="bottom" constant="10" id="onR-rE-eXw"/>
+                        <constraint firstItem="F5g-2t-0fj" firstAttribute="centerX" secondItem="XnR-JP-P2y" secondAttribute="centerX" id="qNi-IE-oXJ"/>
+                        <constraint firstItem="J7e-fS-Gl4" firstAttribute="leading" secondItem="XnR-JP-P2y" secondAttribute="leading" constant="10" id="rOT-QG-LiN"/>
+                        <constraint firstAttribute="trailing" secondItem="FXy-a7-Lbh" secondAttribute="trailing" constant="10" id="v5I-49-gPG"/>
+                        <constraint firstAttribute="trailing" secondItem="I8g-lY-WGp" secondAttribute="trailing" id="whO-yu-gGw"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="XnR-JP-P2y" secondAttribute="bottom" id="WRQ-4U-HQd"/>
+                <constraint firstItem="XnR-JP-P2y" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="pxI-H9-fRE"/>
+                <constraint firstItem="XnR-JP-P2y" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="qt0-Yc-i3j"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="XnR-JP-P2y" secondAttribute="trailing" id="vhw-W5-zsF"/>
+            </constraints>
+            <point key="canvasLocation" x="119.2" y="19.340329835082461"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="attachment_image" width="570" height="372"/>
+        <namedColor name="AppThemeColor">
+            <color red="0.54500001668930054" green="0.77300000190734863" blue="0.24699999392032623" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

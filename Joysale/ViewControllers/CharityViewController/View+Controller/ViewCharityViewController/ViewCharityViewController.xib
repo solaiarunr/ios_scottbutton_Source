@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ViewCharityViewController" customModule="Scott_Button" customModuleProvider="target">
+            <connections>
+                <outlet property="ContentView" destination="fpv-NY-ZnK" id="wUK-pP-Xg4"/>
+                <outlet property="DateLbl" destination="pwD-IG-RVH" id="GAT-6m-j3Z"/>
+                <outlet property="DesLbl" destination="U2v-1i-q7n" id="2BE-Bz-DSe"/>
+                <outlet property="HeadingLbl" destination="zfo-C0-3Ja" id="zsT-84-qv1"/>
+                <outlet property="ImgView" destination="amL-db-gfS" id="Zg8-lL-6th"/>
+                <outlet property="PostByLbl" destination="h7b-mG-Jr4" id="L4H-F7-f0L"/>
+                <outlet property="TitleLbl" destination="k5W-7y-6ta" id="FWD-Zo-bKC"/>
+                <outlet property="backBtn" destination="SYx-yD-5VB" id="vDr-rQ-o5h"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sXo-h2-6M6">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Xaf-ym-pQ1">
+                            <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" id="6BT-75-bBp">
+                                    <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="app_headerlogo" translatesAutoresizingMaskIntoConstraints="NO" id="amL-db-gfS">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="220"/>
+                                            <color key="backgroundColor" name="BackGroundColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="220" id="0pC-mz-fel"/>
+                                            </constraints>
+                                        </imageView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fpv-NY-ZnK">
+                                            <rect key="frame" x="0.0" y="200" width="375" height="447"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7Vb-rP-r1A">
+                                                    <rect key="frame" x="10" y="0.0" width="355" height="447"/>
+                                                    <subviews>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0h1-Ri-Xed">
+                                                            <rect key="frame" x="0.0" y="0.0" width="355" height="100"/>
+                                                            <subviews>
+                                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="w4B-nw-lTE">
+                                                                    <rect key="frame" x="0.0" y="10" width="355" height="80"/>
+                                                                    <subviews>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="charity Block page content" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="k5W-7y-6ta">
+                                                                            <rect key="frame" x="0.0" y="0.0" width="355" height="37.5"/>
+                                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                                                            <color key="textColor" name="AppTextColor"/>
+                                                                            <nil key="highlightedColor"/>
+                                                                        </label>
+                                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="AHm-YG-lwq">
+                                                                            <rect key="frame" x="0.0" y="42.5" width="355" height="37.5"/>
+                                                                            <subviews>
+                                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Posted By" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="h7b-mG-Jr4">
+                                                                                    <rect key="frame" x="0.0" y="0.0" width="355" height="19"/>
+                                                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                                    <color key="textColor" name="AppTextColor"/>
+                                                                                    <nil key="highlightedColor"/>
+                                                                                </label>
+                                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Admin" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pwD-IG-RVH">
+                                                                                    <rect key="frame" x="0.0" y="19" width="355" height="18.5"/>
+                                                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                                    <color key="textColor" name="AppTextColor"/>
+                                                                                    <nil key="highlightedColor"/>
+                                                                                </label>
+                                                                            </subviews>
+                                                                        </stackView>
+                                                                    </subviews>
+                                                                </stackView>
+                                                            </subviews>
+                                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                            <constraints>
+                                                                <constraint firstItem="w4B-nw-lTE" firstAttribute="top" secondItem="0h1-Ri-Xed" secondAttribute="top" constant="10" id="DUD-vr-yxa"/>
+                                                                <constraint firstAttribute="height" constant="100" id="Gbk-4p-e6P"/>
+                                                                <constraint firstAttribute="bottom" secondItem="w4B-nw-lTE" secondAttribute="bottom" constant="10" id="YfK-BT-dWR"/>
+                                                                <constraint firstAttribute="trailing" secondItem="w4B-nw-lTE" secondAttribute="trailing" id="xjn-iw-bjq"/>
+                                                                <constraint firstItem="w4B-nw-lTE" firstAttribute="leading" secondItem="0h1-Ri-Xed" secondAttribute="leading" id="zXb-lW-A2V"/>
+                                                            </constraints>
+                                                        </view>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="U2v-1i-q7n">
+                                                            <rect key="frame" x="0.0" y="100" width="355" height="147"/>
+                                                            <string key="text">A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity </string>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" name="AppTextColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="eHu-Cq-0OF">
+                                                            <rect key="frame" x="0.0" y="247" width="355" height="200"/>
+                                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="200" id="2OZ-O9-SRX"/>
+                                                            </constraints>
+                                                        </view>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="trailing" secondItem="7Vb-rP-r1A" secondAttribute="trailing" constant="10" id="4ln-c6-jnw"/>
+                                                <constraint firstItem="7Vb-rP-r1A" firstAttribute="top" secondItem="fpv-NY-ZnK" secondAttribute="top" id="Odz-My-z0w"/>
+                                                <constraint firstAttribute="bottom" secondItem="7Vb-rP-r1A" secondAttribute="bottom" id="hAZ-GC-NrK"/>
+                                                <constraint firstItem="7Vb-rP-r1A" firstAttribute="leading" secondItem="fpv-NY-ZnK" secondAttribute="leading" constant="10" id="ooY-zr-GRW"/>
+                                            </constraints>
+                                        </view>
+                                    </subviews>
+                                    <viewLayoutGuide key="safeArea" id="9hZ-aJ-PaZ"/>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstAttribute="trailing" secondItem="fpv-NY-ZnK" secondAttribute="trailing" id="Awk-GZ-wu6"/>
+                                        <constraint firstAttribute="trailing" secondItem="amL-db-gfS" secondAttribute="trailing" id="OhX-tT-cAZ"/>
+                                        <constraint firstAttribute="bottom" secondItem="fpv-NY-ZnK" secondAttribute="bottom" id="TI2-rn-5aC"/>
+                                        <constraint firstItem="fpv-NY-ZnK" firstAttribute="top" secondItem="amL-db-gfS" secondAttribute="bottom" constant="-20" id="TVi-C4-iS9"/>
+                                        <constraint firstItem="fpv-NY-ZnK" firstAttribute="leading" secondItem="6BT-75-bBp" secondAttribute="leading" id="Wdp-q6-cxY"/>
+                                        <constraint firstItem="amL-db-gfS" firstAttribute="leading" secondItem="6BT-75-bBp" secondAttribute="leading" id="l1A-Ta-EFb"/>
+                                        <constraint firstItem="amL-db-gfS" firstAttribute="top" secondItem="6BT-75-bBp" secondAttribute="top" id="rgo-eD-CXn"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="Xaf-ym-pQ1" firstAttribute="width" secondItem="sXo-h2-6M6" secondAttribute="width" id="Agj-vd-4pT"/>
+                        <constraint firstItem="Xaf-ym-pQ1" firstAttribute="leading" secondItem="sXo-h2-6M6" secondAttribute="leading" id="Kxg-Z8-Z0Z"/>
+                        <constraint firstAttribute="trailing" secondItem="Xaf-ym-pQ1" secondAttribute="trailing" id="S8P-ZF-1vf"/>
+                        <constraint firstItem="Xaf-ym-pQ1" firstAttribute="top" secondItem="sXo-h2-6M6" secondAttribute="top" id="VRL-ik-0AO"/>
+                        <constraint firstAttribute="bottom" secondItem="Xaf-ym-pQ1" secondAttribute="bottom" id="pL6-mB-UZy"/>
+                        <constraint firstItem="Xaf-ym-pQ1" firstAttribute="height" secondItem="sXo-h2-6M6" secondAttribute="height" priority="250" id="zBy-La-E0f"/>
+                    </constraints>
+                    <viewLayoutGuide key="contentLayoutGuide" id="GX8-AX-yNl"/>
+                    <viewLayoutGuide key="frameLayoutGuide" id="nxq-Rg-SS9"/>
+                </scrollView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kkd-BI-Pyq">
+                    <rect key="frame" x="0.0" y="20" width="375" height="40"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SYx-yD-5VB">
+                            <rect key="frame" x="10" y="2.5" width="35" height="35"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="35" id="1SS-n4-vbU"/>
+                                <constraint firstAttribute="height" constant="35" id="3sf-d8-zct"/>
+                            </constraints>
+                            <color key="tintColor" name="BlackColor"/>
+                            <state key="normal" image="detail_back"/>
+                            <connections>
+                                <action selector="backBtn_Act:" destination="-1" eventType="touchUpInside" id="IFE-5C-pZf"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="charity" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zfo-C0-3Ja">
+                            <rect key="frame" x="160" y="10" width="55.5" height="20.5"/>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="D8z-F5-mfJ"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="40" id="OBs-ty-uhp"/>
+                        <constraint firstItem="zfo-C0-3Ja" firstAttribute="centerY" secondItem="kkd-BI-Pyq" secondAttribute="centerY" id="a9e-cm-5JO"/>
+                        <constraint firstItem="SYx-yD-5VB" firstAttribute="centerY" secondItem="kkd-BI-Pyq" secondAttribute="centerY" id="arL-87-aWF"/>
+                        <constraint firstAttribute="height" constant="40" id="bUy-DP-rdk"/>
+                        <constraint firstItem="SYx-yD-5VB" firstAttribute="leading" secondItem="kkd-BI-Pyq" secondAttribute="leading" constant="10" id="eGC-RH-doT"/>
+                        <constraint firstItem="zfo-C0-3Ja" firstAttribute="centerX" secondItem="kkd-BI-Pyq" secondAttribute="centerX" id="hsz-zW-fzI"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="sXo-h2-6M6" firstAttribute="bottom" secondItem="fnl-2z-Ty3" secondAttribute="bottom" id="9jw-Kb-kKa"/>
+                <constraint firstItem="kkd-BI-Pyq" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="K9D-ov-IBW"/>
+                <constraint firstItem="kkd-BI-Pyq" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Rig-If-r61"/>
+                <constraint firstItem="kkd-BI-Pyq" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Y2P-Zc-oga"/>
+                <constraint firstItem="sXo-h2-6M6" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Z4o-xX-gQO"/>
+                <constraint firstItem="sXo-h2-6M6" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="rl3-Lv-NNc"/>
+                <constraint firstItem="sXo-h2-6M6" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="t42-Tf-pbH"/>
+            </constraints>
+            <point key="canvasLocation" x="18.399999999999999" y="19.340329835082461"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="app_headerlogo" width="138.5" height="22.5"/>
+        <image name="detail_back" width="13.5" height="24"/>
+        <namedColor name="AppTextColor">
+            <color red="0.26666666666666666" green="0.26666666666666666" blue="0.26666666666666666" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="BackGroundColor">
+            <color red="0.95686274509803926" green="0.95686274509803926" blue="0.95686274509803926" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="BlackColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "6E0782A1-CA79-4D58-B7D2-B8879A656F28"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FB1C0D52-ABA6-4892-AC1B-F2DEE4F553CD"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "25"
+            endingLineNumber = "25"
+            landmarkName = "getUserProductsData(category_id:subcategory_id:user_id:product_id:onSuccess:onFailure:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9CD8F2AC-1A11-4FCF-9BC2-477F48909444"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "26"
+            endingLineNumber = "26"
+            landmarkName = "getUserProductsData(category_id:subcategory_id:user_id:product_id:onSuccess:onFailure:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AC8D0A94-548F-4836-B0BF-9A63978F65A4"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "24"
+            endingLineNumber = "24"
+            landmarkName = "getUserProductsData(category_id:subcategory_id:user_id:product_id:onSuccess:onFailure:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "AC8D0A94-548F-4836-B0BF-9A63978F65A4 - cde1135f9e932a79"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.ItemDetailsViewModel.getUserProductsData(category_id: Swift.String, subcategory_id: Swift.String, user_id: Swift.String, product_id: Swift.String, onSuccess: (Swift.Bool) -&gt; (), onFailure: (Swift.String) -&gt; ()) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "24"
+                  endingLineNumber = "24"
+                  offsetFromSymbolStart = "760">
+               </Location>
+               <Location
+                  uuid = "AC8D0A94-548F-4836-B0BF-9A63978F65A4 - 2b1bfc5be28ca859"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (SwiftyJSON.JSON) -&gt; () in Joysale.ItemDetailsViewModel.getUserProductsData(category_id: Swift.String, subcategory_id: Swift.String, user_id: Swift.String, product_id: Swift.String, onSuccess: (Swift.Bool) -&gt; (), onFailure: (Swift.String) -&gt; ()) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "25"
+                  endingLineNumber = "25"
+                  offsetFromSymbolStart = "292">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CB3342F6-78F4-4920-99E4-7AF355694DAB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ItemDetailsViewController/View+Model/ItemDetailsViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "23"
+            endingLineNumber = "23"
+            landmarkName = "getUserProductsData(category_id:subcategory_id:user_id:product_id:onSuccess:onFailure:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "53BCF65C-7C83-40A9-BBDF-B7942D81820E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "188"
+            endingLineNumber = "188"
+            landmarkName = "productDetailsAct(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2B2DCE38-6AE8-478B-8C86-E3BA3ADCE942"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "189"
+            endingLineNumber = "189"
+            landmarkName = "productDetailsAct(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "71B164CC-6ED6-46D3-AE23-F810CEB4B81E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "190"
+            endingLineNumber = "190"
+            landmarkName = "productDetailsAct(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "71B164CC-6ED6-46D3-AE23-F810CEB4B81E - 8252ad6288f35fa0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.MyExchangeViewController.productDetailsAct(Swift.String) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "190"
+                  endingLineNumber = "190"
+                  offsetFromSymbolStart = "172">
+               </Location>
+               <Location
+                  uuid = "71B164CC-6ED6-46D3-AE23-F810CEB4B81E - 2e1d4d58856aa7f5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool) -&gt; () in Joysale.MyExchangeViewController.productDetailsAct(Swift.String) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "191"
+                  endingLineNumber = "191"
+                  offsetFromSymbolStart = "108">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "914038B4-F0FF-42DF-BAA7-4375C9D58DF0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "191"
+            endingLineNumber = "191"
+            landmarkName = "productDetailsAct(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "BFC010DA-958A-4FCA-85DB-01BE50A3CCFE"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "192"
+            endingLineNumber = "192"
+            landmarkName = "productDetailsAct(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D278CBBA-9A84-4CCA-B189-EFB6C2C570CC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "208"
+            endingLineNumber = "208"
+            landmarkName = "myProductDetailsAct(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3A1665D7-30FB-420F-94AC-0B9F30D8E886"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "206"
+            endingLineNumber = "206"
+            landmarkName = "myProductDetailsAct(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "3A1665D7-30FB-420F-94AC-0B9F30D8E886 - d3fce800d8eefd03"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.MyExchangeViewController.myProductDetailsAct(__C.UITapGestureRecognizer) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "206"
+                  endingLineNumber = "206"
+                  offsetFromSymbolStart = "96">
+               </Location>
+               <Location
+                  uuid = "3A1665D7-30FB-420F-94AC-0B9F30D8E886 - d3fce800d8eefd03"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.MyExchangeViewController.myProductDetailsAct(__C.UITapGestureRecognizer) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "206"
+                  endingLineNumber = "206"
+                  offsetFromSymbolStart = "152">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "55E715AE-3426-46C0-BE94-6A37D4DFDC75"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "207"
+            endingLineNumber = "207"
+            landmarkName = "myProductDetailsAct(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "55E715AE-3426-46C0-BE94-6A37D4DFDC75 - d3fce800d8eefd20"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.MyExchangeViewController.myProductDetailsAct(__C.UITapGestureRecognizer) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "207"
+                  endingLineNumber = "207"
+                  offsetFromSymbolStart = "184">
+               </Location>
+               <Location
+                  uuid = "55E715AE-3426-46C0-BE94-6A37D4DFDC75 - d3fce800d8eefd20"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Joysale.MyExchangeViewController.myProductDetailsAct(__C.UITapGestureRecognizer) -&gt; ()"
+                  moduleName = "Joysale"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/apple/Documents/projects/product_works/Joysale_Delete_Option/Joysale_With_Addon/Joysale/ViewControllers/ExchangeListViewController/View+Controller/MyExchangeViewController/MyExchangeViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "207"
+                  endingLineNumber = "207"
+                  offsetFromSymbolStart = "688">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

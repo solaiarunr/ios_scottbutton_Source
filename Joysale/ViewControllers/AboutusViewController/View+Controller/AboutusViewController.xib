@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="AboutusViewController" customModule="AppName" customModuleProvider="target">
+            <connections>
+                <outlet property="DesLbl" destination="0Bb-XL-lXF" id="jMn-Jr-kF4"/>
+                <outlet property="YoutubeView" destination="YP9-Ad-mot" id="kT6-9Y-621"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8u1-Ob-MRt">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7bS-Jz-0XN">
+                            <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" id="8QY-EA-M9O">
+                                    <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="app_headerlogo" translatesAutoresizingMaskIntoConstraints="NO" id="GWI-ji-flQ">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                                            <color key="backgroundColor" name="BackGroundColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" id="ucZ-XF-ZYZ"/>
+                                            </constraints>
+                                        </imageView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="z7m-dQ-3w3">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="mEL-0B-1d6">
+                                                    <rect key="frame" x="10" y="15" width="355" height="632"/>
+                                                    <subviews>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0Bb-XL-lXF">
+                                                            <rect key="frame" x="0.0" y="0.0" width="355" height="432"/>
+                                                            <mutableString key="text">A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity A charity’s aims have to fall into categories that the law says are charitable. These are things like preventing or relieving poverty, or advancing the arts, culture, heritage or science.
+It has to be established exclusively for what is known as public benefit (see below). That means its only purpose must be charitable.
+Charities can’t make profits. All the money they raise has to go towards achieving their aims. A charity can’t have owners or shareholders who benefit from it.
+Charities have to state what their charitable objectives are in order to be registered with the Charity </mutableString>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                                            <color key="textColor" name="AppTextColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YP9-Ad-mot" customClass="WKYTPlayerView">
+                                                            <rect key="frame" x="0.0" y="432" width="355" height="200"/>
+                                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="200" id="R1X-bs-E9Z"/>
+                                                            </constraints>
+                                                        </view>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="bottom" secondItem="mEL-0B-1d6" secondAttribute="bottom" id="BS0-O0-R5i"/>
+                                                <constraint firstAttribute="trailing" secondItem="mEL-0B-1d6" secondAttribute="trailing" constant="10" id="J7h-Cr-2qR"/>
+                                                <constraint firstItem="mEL-0B-1d6" firstAttribute="top" secondItem="z7m-dQ-3w3" secondAttribute="top" constant="15" id="kr2-QL-uaP"/>
+                                                <constraint firstItem="mEL-0B-1d6" firstAttribute="leading" secondItem="z7m-dQ-3w3" secondAttribute="leading" constant="10" id="zeV-hz-Ppx"/>
+                                            </constraints>
+                                        </view>
+                                    </subviews>
+                                    <viewLayoutGuide key="safeArea" id="71e-Tm-UH2"/>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstAttribute="bottom" secondItem="z7m-dQ-3w3" secondAttribute="bottom" id="5DW-kZ-xiS"/>
+                                        <constraint firstItem="z7m-dQ-3w3" firstAttribute="top" secondItem="GWI-ji-flQ" secondAttribute="bottom" id="9Y4-4Z-UAO"/>
+                                        <constraint firstItem="GWI-ji-flQ" firstAttribute="top" secondItem="8QY-EA-M9O" secondAttribute="top" id="BZa-a7-YZh"/>
+                                        <constraint firstItem="z7m-dQ-3w3" firstAttribute="leading" secondItem="8QY-EA-M9O" secondAttribute="leading" id="MAn-HU-bi2"/>
+                                        <constraint firstAttribute="trailing" secondItem="GWI-ji-flQ" secondAttribute="trailing" id="MII-s5-Zp4"/>
+                                        <constraint firstAttribute="trailing" secondItem="z7m-dQ-3w3" secondAttribute="trailing" id="TiI-cB-w12"/>
+                                        <constraint firstItem="GWI-ji-flQ" firstAttribute="leading" secondItem="8QY-EA-M9O" secondAttribute="leading" id="kYv-96-bxE"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="7bS-Jz-0XN" secondAttribute="trailing" id="L54-6A-Wav"/>
+                        <constraint firstAttribute="bottom" secondItem="7bS-Jz-0XN" secondAttribute="bottom" id="Skj-7B-SUU"/>
+                        <constraint firstItem="7bS-Jz-0XN" firstAttribute="height" secondItem="8u1-Ob-MRt" secondAttribute="height" priority="250" id="c3o-NS-Pvh"/>
+                        <constraint firstItem="7bS-Jz-0XN" firstAttribute="width" secondItem="8u1-Ob-MRt" secondAttribute="width" id="hlE-b4-Jcf"/>
+                        <constraint firstItem="7bS-Jz-0XN" firstAttribute="leading" secondItem="8u1-Ob-MRt" secondAttribute="leading" id="mMO-Lt-k7Q"/>
+                        <constraint firstItem="7bS-Jz-0XN" firstAttribute="top" secondItem="8u1-Ob-MRt" secondAttribute="top" id="oOE-DT-dTl"/>
+                    </constraints>
+                    <viewLayoutGuide key="contentLayoutGuide" id="YPL-en-Fxe"/>
+                    <viewLayoutGuide key="frameLayoutGuide" id="24n-8o-Y2x"/>
+                </scrollView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="8u1-Ob-MRt" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="0rg-Yd-jq3"/>
+                <constraint firstItem="8u1-Ob-MRt" firstAttribute="bottom" secondItem="fnl-2z-Ty3" secondAttribute="bottom" id="TPR-f8-3Ng"/>
+                <constraint firstItem="8u1-Ob-MRt" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="TR0-dG-XlJ"/>
+                <constraint firstItem="8u1-Ob-MRt" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="k5t-2M-faP"/>
+            </constraints>
+            <point key="canvasLocation" x="119.2" y="19.340329835082461"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="app_headerlogo" width="106.5" height="26.5"/>
+        <namedColor name="AppTextColor">
+            <color red="0.26666666666666666" green="0.26666666666666666" blue="0.26666666666666666" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="BackGroundColor">
+            <color red="0.95686274509803926" green="0.95686274509803926" blue="0.95686274509803926" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
